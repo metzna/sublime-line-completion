@@ -1,0 +1,6 @@
+__pycache__/
+models/*.gguf
+bin/
+bin-vulkan/
+.server.pid
+server.log

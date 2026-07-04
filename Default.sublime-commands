@@ -1,0 +1,10 @@
+[
+    {
+        "caption": "LineCompletion: Trigger Suggestion",
+        "command": "line_completion_trigger"
+    },
+    {
+        "caption": "LineCompletion: Dismiss Suggestion",
+        "command": "line_completion_dismiss"
+    }
+]

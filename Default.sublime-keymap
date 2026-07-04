@@ -1,0 +1,22 @@
+[
+    {
+        "keys": ["tab"],
+        "command": "line_completion_accept",
+        "context": [{"key": "line_completion_visible"}]
+    },
+    {
+        "keys": ["ctrl+right"],
+        "command": "line_completion_accept",
+        "args": {"first_line_only": true},
+        "context": [{"key": "line_completion_visible"}]
+    },
+    {
+        "keys": ["escape"],
+        "command": "line_completion_dismiss",
+        "context": [{"key": "line_completion_visible"}]
+    },
+    {
+        "keys": ["alt+\\"],
+        "command": "line_completion_trigger"
+    }
+]

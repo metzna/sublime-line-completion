@@ -1,0 +1,26 @@
+{
+    // "llama": local llama-server via /infill (start it with serve.sh).
+    // "fake": canned suggestions, for testing the UI without a model.
+    "backend": "llama",
+    "endpoint": "http://127.0.0.1:8012",
+    // Start/stop the bundled llama-server automatically with Sublime.
+    // Disable if you run your own server on the endpoint above.
+    "manage_server": true,
+    // Paths relative to the package directory. The Vulkan build runs the
+    // model on the GPU (RX 560); for the CPU fallback use
+    // "bin/llama-server" + the 0.5b model and drop the -ngl argument.
+    "server_binary": "bin-vulkan/llama-server",
+    "server_model": "models/qwen2.5-coder-1.5b-q4_k_m.gguf",
+    "server_args": ["-ngl", "99"],
+
+    "enabled": true,
+    // Suggest automatically while typing; manual trigger is alt+\ either way.
+    "auto_trigger": true,
+    "debounce_ms": 150,
+
+    "max_tokens": 64,
+    "max_lines": 6,
+    // How many characters before (and half of that after) the cursor are
+    // sent to the model.
+    "context_chars": 4000
+}

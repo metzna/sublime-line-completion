@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Write(/home/laurenz/Dokumente/Code/sublime-tree-enhancer/**)",
+      "Edit(/home/laurenz/Dokumente/Code/sublime-tree-enhancer/**)",
+      "Bash(*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
